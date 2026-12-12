@@ -9,4 +9,4 @@ spec:
     spec:
       containers:
         - name: deanqx-com
-          image: ghcr.io/deanqx/deanqx.com:20261212-132245-49303f3 # {"$imagepolicy": "deanqx-com-staging:deanqx-com-staging"}
+          image: ghcr.io/deanqx/deanqx.com:20261212-134029-43f4b7c # {"$imagepolicy": "deanqx-com-staging:deanqx-com-staging"}
